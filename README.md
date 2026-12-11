@@ -84,3 +84,14 @@
 - **掘金独立开发记录**：[https://juejin.cn/post/7715222743373135882](https://juejin.cn/post/7715222743373135882)
 - **支持邮箱**：`minefocus_support@163.com`
 - **ICP 备案**：沪ICP备2026040970号
+---
+
+## International Edition (`minefocus.site`) / 国际英文版
+
+- **Official International Website**: [https://minefocus.site/](https://minefocus.site/)
+- **Instant Online Pomodoro Timer & Sound Mixer**: [https://minefocus.site/pomodoro-timer.html](https://minefocus.site/pomodoro-timer.html)
+- **Open Night Rain Study Room ($0 Guest, 1-Click Start)**: [https://minefocus.site/focus?scene=scene-069](https://minefocus.site/focus?scene=scene-069)
+- **79 Scenes · 38 Sounds · Acoustic Dataset (`k >= 20`)**: [Scene Library](https://minefocus.site/scene-library.html) · [Sound Mixer](https://minefocus.site/sound-library.html) · [Study Trends Dataset](https://minefocus.site/study-trends.html)
+- **Zero-Cookie Notion & Obsidian Widget (`connect-src 'none'`)**: [Notion Builder](https://minefocus.site/guides/notion-pomodoro-timer-widget.html) · [Obsidian Widget](https://minefocus.site/guides/obsidian-iframe-pomodoro-timer.html)
+- **Browser Extension (`v1.0.0` Manifest V3 ZIP)**: [Download Release v1.0.0](https://github.com/ALEX322-xx/minefocus-web/releases/tag/v1.0.0)
+- **LLMs & Markdown Mirrors**: [`llms.txt`](https://minefocus.site/llms.txt) · [`llms-full.txt`](https://minefocus.site/llms-full.txt)
